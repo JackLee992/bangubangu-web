@@ -9,7 +9,7 @@ header,nav,.brand,.lang,.devices,footer {display:flex;align-items:center}
 header,footer {justify-content:space-between}
 header {height:84px;border-bottom:1px solid var(--edge)}
 nav {gap:28px;font-size:.94rem;font-weight:550}
-.brand {gap:10px;font-size:1.24rem;font-weight:730;letter-spacing:-.045em;font-family:ui-rounded,"SF Pro Rounded",-apple-system,Arial,sans-serif}
+.brand {white-space:nowrap;gap:10px;font-size:1.24rem;font-weight:730;letter-spacing:-.045em;font-family:ui-rounded,"SF Pro Rounded",-apple-system,Arial,sans-serif}
 .brand img {border-radius:24%;width:36px;height:36px}
 .lang {gap:10px;font-size:.9rem;font-weight:500}
 .lang b {color:var(--accent);font-weight:650}
